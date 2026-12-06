@@ -31,12 +31,31 @@ This project integrates Python, Machine Learning, FastAPI, and Streamlit to prov
 
 Credit-Card-Fraud-Detection/
 │
-├── api.py
-├── app.py
-├── creditcard.csv
-├── fraud_detection_model.pkl
-├── requirements.txt
+├── Credit Card Fraud Detection/
+│   ├── api.py
+│   ├── app.py
+│   ├── fraud_detection_model.pkl
+│   └── requirements.txt
+│
 └── README.md
+
+Note: The original "creditcard.csv" dataset is downloaded separately from Kaggle.
+
+📊 Dataset
+
+The dataset used in this project was obtained from Kaggle.
+
+Dataset Source: "Credit Card Fraud Detection Dataset – Kaggle" (https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud)
+
+Dataset Download Instructions
+
+1. Open the Kaggle dataset link.
+2. Sign in to your Kaggle account.
+3. Download the dataset.
+4. Extract the downloaded file.
+5. Place "creditcard.csv" inside the "Credit Card Fraud Detection" project folder.
+
+Note: The original dataset is approximately 143 MB and is not included in this GitHub repository because of upload size limitations.
 
 ⚙️ Project Components
 
@@ -56,11 +75,12 @@ Streamlit provides an interactive interface where users can enter transaction de
 
 Step 1: Clone the Repository
 
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/jyothi0812/credit-card-fraud-detection.git
 
 Step 2: Navigate to the Project Folder
 
 cd credit-card-fraud-detection
+cd "Credit Card Fraud Detection"
 
 Step 3: Install Required Libraries
 
@@ -80,7 +100,7 @@ Open another terminal and execute:
 
 streamlit run app.py
 
-📊 Expected Output
+📈 Expected Output
 
 The application predicts whether a transaction is:
 
@@ -106,8 +126,35 @@ The prediction depends on the input transaction details and the trained model.
 - Enhance the user interface.
 - Implement real-time fraud detection.
 
-👩‍💻 Author
+👩‍💻 About Me
 
 Jyothi Tanneeru
 
-Aspiring Data Scientist | AI/ML Enthusiasst
+Aspiring Data Scientist | AI/ML Enthusiast
+
+I am passionate about Data Science, Artificial Intelligence, and Machine Learning. I enjoy working on real-world problems using Python, Machine Learning algorithms, and AI technologies.
+
+Areas of Interest
+
+- Data Science
+- Machine Learning
+- Artificial Intelligence
+- Deep Learning
+- Predictive Analytics
+- Generative AI
+
+Technical Skills
+
+- Python
+- SQL
+- Machine Learning
+- Statistics
+- Exploratory Data Analysis
+- FastAPI
+- Streamlit
+
+⭐ Always learning and building projects to solve real-world problems.
+
+---
+
+Thank you for visiting my project!
