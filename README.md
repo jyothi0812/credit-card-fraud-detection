@@ -126,6 +126,9 @@ The prediction depends on the input transaction details and the trained model.
 - Enhance the user interface.
 - Implement real-time fraud detection.
 
+  Live App:
+  https://credit-card-fraud-detection-nkxys7buhqz7jgc5twaytk.streamlit.app
+
 👩‍💻 About Me
 
 Jyothi Tanneeru
